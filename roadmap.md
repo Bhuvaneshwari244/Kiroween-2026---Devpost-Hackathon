@@ -1,0 +1,3 @@
+- [x] Add a clear project README using verified AgriLink features and setup details.
+- [ ] Expand the README with detailed, verified product and setup explanations.
+- [ ] Push the project to the requested GitHub repository (waiting for GitHub connection approval).
