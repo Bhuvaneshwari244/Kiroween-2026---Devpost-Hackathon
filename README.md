@@ -4,16 +4,35 @@
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-5.4.19-646CFF?logo=vite)](https://vitejs.dev/)
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel)](https://kiroween-2026-devpost-hackathon.vercel.app)
 
 > Empowering farmers with AI-driven solutions accessible in 30+ regional languages
 
-[Live Demo](#) | [Video Demo](#) | [Documentation](#)
+**🌐 [Live Demo](https://kiroween-2026-devpost-hackathon.vercel.app)** | **📹 [Video Demo](https://youtu.be/YOUR_VIDEO_ID)** | **📂 [GitHub Repo](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon)**
 
 ---
 
 ## 🌟 Overview
 
 AgriLink is a comprehensive agricultural platform that democratizes farming technology by providing AI-powered tools for crop disease diagnosis, soil analysis, real-time market prices, and expert consultation - all accessible in the farmer's native language.
+
+**🚀 Try it now:** [https://kiroween-2026-devpost-hackathon.vercel.app](https://kiroween-2026-devpost-hackathon.vercel.app)
+
+---
+
+## 🎬 Quick Demo
+
+Visit our live application to experience:
+
+1. **🔬 AI Disease Diagnosis** - Upload a plant photo and get instant diagnosis
+2. **📊 Live Mandi Rates** - View real-time prices from 500+ markets
+3. **🤖 Smart Chatbot** - Ask farming questions in your language
+4. **🌾 Crop Library** - Explore 100+ crops with detailed guides
+5. **🪨 Soil & Fertilizer Analysis** - Analyze soil and fertilizer composition
+
+**Live App:** [https://kiroween-2026-devpost-hackathon.vercel.app](https://kiroween-2026-devpost-hackathon.vercel.app)
+
+**GitHub:** [https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon)
 
 ### 🎯 Key Features
 
@@ -291,9 +310,11 @@ AgriLink aims to:
 
 ## 📞 Contact & Support
 
+- **🌐 Live Demo**: [https://kiroween-2026-devpost-hackathon.vercel.app](https://kiroween-2026-devpost-hackathon.vercel.app)
+- **💻 GitHub Repository**: [https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon)
 - **WhatsApp Integration**: Direct expert consultation available in-app
-- **GitHub Issues**: Report bugs or request features
-- **Email**: [Your Email]
+- **GitHub Issues**: [Report bugs or request features](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon/issues)
+- **Hackathon**: Built for Kiroween 2026 Devpost Hackathon
 
 ---
 
@@ -310,8 +331,14 @@ AgriLink aims to:
 
 **Built with ❤️ for farmers, by innovators who believe technology should serve everyone.**
 
-⭐ Star this repo if you find it helpful!
+### 🔗 Important Links
 
-[Report Bug](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon/issues) · [Request Feature](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon/issues)
+**🌐 [Live Application](https://kiroween-2026-devpost-hackathon.vercel.app)** • **💻 [Source Code](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon)** • **🐛 [Report Bug](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon/issues)** • **✨ [Request Feature](https://github.com/Bhuvaneshwari244/Kiroween-2026---Devpost-Hackathon/issues)**
+
+---
+
+⭐ **Star this repo if you find it helpful!**
+
+Made for **Kiroween 2026 Devpost Hackathon** 🏆
 
 </div>
