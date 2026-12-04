@@ -306,28 +306,6 @@ AgriLink aims to:
 
 ---
 
-## 🗺️ Roadmap
-
-### Q1 2027
-- [ ] Progressive Web App with offline support
-- [ ] Native camera integration
-- [ ] Weather API integration
-- [ ] Voice input support
-
-### Q2 2027
-- [ ] Expert network for video consultations
-- [ ] Farmer marketplace
-- [ ] Learning hub with video tutorials
-- [ ] SMS fallback for feature phones
-
-### Q3-Q4 2027
-- [ ] IoT integration (soil sensors, irrigation)
-- [ ] Satellite imagery for field monitoring
-- [ ] Microfinance integration
-- [ ] Equipment rental marketplace
-
----
-
 <div align="center">
 
 **Built with ❤️ for farmers, by innovators who believe technology should serve everyone.**
